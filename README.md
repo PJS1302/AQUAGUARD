@@ -247,3 +247,5 @@ uvicorn backend.main:app --host 0.0.0.0 --port 8000
 ```
 
 This starter prioritizes transparent behavior: incompatible datasets fail clearly, original data remains unchanged, actual experiments calculate their own values, and absent user artifacts remain absent.
+
+Done by : Dhanusri SR, Pranav Dev G, Prejit J Santhosh.
